@@ -1,5 +1,12 @@
 # Change Log
 
+## 1.48.0
+
+### Patch Changes
+
+- Updated dependencies [19e6c8f]
+  - @logto/schemas@1.48.0
+
 ## 1.47.0
 
 ### Patch Changes

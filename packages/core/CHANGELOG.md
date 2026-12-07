@@ -1,5 +1,24 @@
 # Change Log
 
+## 1.48.0
+
+### Minor Changes
+
+- 19e6c8f: add durable webhook delivery with up to 24 hours of retries and manual redelivery
+
+  Once queued, deliveries survive Logto restarts. The Console shows the last 48 hours of delivery history, and you can redeliver permanently failed deliveries from the Console or the Management API. Retries and redeliveries keep the same delivery ID for deduplication.
+
+### Patch Changes
+
+- 7162b4f: speed up the OpenAPI document endpoints
+
+  `/api/swagger.json` and `/api/.well-known/{management,experience,user}.openapi.json` merged their supplement documents in quadratic time, which held up every other request served by the same instance for a second or more. They are now assembled in linear time, about 10 times faster for `/api/swagger.json`, and the returned documents are unchanged.
+
+- Updated dependencies [19e6c8f]
+  - @logto/console@1.45.0
+  - @logto/schemas@1.48.0
+  - @logto/cli@1.48.0
+
 ## 1.47.0
 
 ### Minor Changes

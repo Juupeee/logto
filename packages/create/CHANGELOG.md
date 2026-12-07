@@ -1,5 +1,11 @@
 # Change Log
 
+## 1.48.0
+
+### Patch Changes
+
+- @logto/cli@1.48.0
+
 ## 1.47.0
 
 ### Patch Changes
